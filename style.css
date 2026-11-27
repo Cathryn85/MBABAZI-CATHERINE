@@ -1,0 +1,9 @@
+ h1 {
+     background-color: rgb(29, 21, 21);
+     color: white;
+ }
+
+ p {
+     font-size: 25px;
+     border: 5pt solid rgb(9, 13, 233);
+ }
